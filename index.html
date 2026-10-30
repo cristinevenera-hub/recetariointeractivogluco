@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GlucoBalance · 200 recetas interactivas para diabéticos delgados</title>
+<style>
+:root{--navy:#24406b;--green:#4f8a2e;--gold:#b9803f;--bg:#fbf8f2;--card:#fff;--ink:#1f2d3b;--mute:#566574;--line:#e7e0d2;--soft:#eef4e8;--hd:rgba(251,248,242,.94);--dk:#24406b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--navy:#a9c2e8;--green:#7fbf55;--gold:#e0a768;--bg:#12181f;--card:#1c242d;--ink:#e8edf2;--mute:#a3b0bd;--line:#2b3641;--soft:#1b2a1f;--hd:rgba(18,24,31,.94);--dk:#0d2342}}
+:root[data-theme="dark"]{--navy:#a9c2e8;--green:#7fbf55;--gold:#e0a768;--bg:#12181f;--card:#1c242d;--ink:#e8edf2;--mute:#a3b0bd;--line:#2b3641;--soft:#1b2a1f;--hd:rgba(18,24,31,.94);--dk:#0d2342}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:78px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hd);z-index:30}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+.bar{background:var(--dk);color:#fff;text-align:center;font-size:14px;padding:9px 12px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--hd);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{font-weight:800;font-size:22px;color:var(--navy);letter-spacing:-.02em;text-decoration:none}.logo b{color:var(--green)}
+.links{display:flex;gap:22px;align-items:center}.links a{color:var(--mute);text-decoration:none;font-size:15px}.links a.btn{color:#fff}
+@media(max-width:720px){.links a:not(.btn){display:none}}
+.btn{display:inline-block;background:#3f7d22;color:#fff;font-weight:700;text-decoration:none;border-radius:12px;padding:15px 28px;font-size:17px;box-shadow:0 8px 22px rgba(79,138,46,.32);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn.s{padding:10px 18px;font-size:15px;box-shadow:none}
+section{padding:68px 0}.alt{background:var(--soft)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:52px 0 60px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;text-align:center}.hero ul{display:inline-block;text-align:left}}
+.eb{display:inline-block;background:var(--soft);color:var(--green);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;border-radius:99px}
+h1{font-size:clamp(32px,5.4vw,54px);line-height:1.08;letter-spacing:-.03em;color:var(--navy);margin:18px 0 16px}
+h1 em{font-style:normal;color:var(--green)}
+h2{font-size:clamp(26px,3.8vw,38px);line-height:1.15;letter-spacing:-.02em;color:var(--navy);margin:0 0 12px}
+.sub{font-size:19px;color:var(--mute);margin:0 0 18px}
+.hero ul,ul.ck{list-style:none;padding:0;margin:0 0 24px}.hero li,ul.ck li{padding:5px 0 5px 30px;position:relative}
+.hero li:before,ul.ck li:before{content:"✓";position:absolute;left:0;top:5px;width:20px;height:20px;border-radius:50%;background:var(--green);color:#fff;font-size:12px;line-height:20px;text-align:center}
+.micro{font-size:14px;color:var(--mute);margin:12px 0 0}
+.c{text-align:center}.k{color:var(--gold);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.phone{width:min(300px,100%);margin:0 auto;background:#16202b;border-radius:34px;padding:12px;box-shadow:0 30px 60px rgba(36,64,107,.28);transform:rotate(2deg)}
+.scr{background:var(--bg);border-radius:24px;padding:16px;min-height:430px}
+.scr .t{font-weight:800;color:var(--navy);font-size:15px;margin-bottom:10px}
+.mini{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}.mini span{font-size:11px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--mute)}.mini .on{background:var(--navy);color:var(--bg);border-color:var(--navy)}
+.mc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}.mc small{color:var(--green);font-weight:700;font-size:10px}.mc div{font-weight:600;font-size:14px;color:var(--ink)}
+.strip{background:var(--card);border-block:1px solid var(--line);padding:18px 0}
+.strip .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;text-align:center;font-size:14px;color:var(--mute)}.strip b{display:block;color:var(--navy);font-size:15px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card h3{margin:8px 0 6px;font-size:18px;color:var(--navy)}.card p{margin:0;color:var(--mute);font-size:16px}.ic{font-size:30px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:20px 0 6px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 18px;border-radius:99px;cursor:pointer;font:600 15px system-ui,sans-serif}
+.chip[aria-pressed="true"]{background:var(--navy);color:var(--bg);border-color:var(--navy)}
+.rc{cursor:pointer;text-align:left}.rc .tag{font-size:12px;font-weight:700;color:var(--green)}.rc .why{display:none;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-size:15px;color:var(--mute)}.rc.open .why{display:block}
+.num{width:42px;height:42px;border-radius:50%;background:var(--navy);color:var(--bg);font-weight:800;display:grid;place-items:center;font-size:18px}
+.offer{max-width:520px;margin:28px auto 0;background:var(--card);border:2px solid var(--green);border-radius:24px;padding:34px;box-shadow:0 20px 50px rgba(79,138,46,.18)}
+.offer .p{font-size:56px;font-weight:800;color:var(--navy);line-height:1;margin:8px 0}.offer ul{text-align:left;margin:20px 0}
+.offer .btn{display:block;text-align:center;font-size:19px;padding:18px}
+.gar{display:flex;gap:16px;max-width:620px;margin:30px auto 0;align-items:center;text-align:left}.gar span{font-size:46px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:10px 0}
+summary{cursor:pointer;font-weight:700;color:var(--navy)}details p{margin:10px 0 0;color:var(--mute)}
+.fin{background:var(--dk);color:#fff;text-align:center}.fin h2{color:#fff}.fin p{color:#d5e0f0}
+footer{padding:34px 0;font-size:13px;color:var(--mute)}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--hd);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:12px;align-items:center;justify-content:center}
+.sticky .btn{padding:12px 24px;font-size:16px;flex:0 1 380px;text-align:center}.sticky span{font-size:14px;color:var(--mute);display:none}
+@media(min-width:700px){.sticky span{display:block}}
+</style>
+</head>
+<body>
+<div class="bar">🌿 Oferta de lanzamiento · Acceso inmediato · Garantía de 7 días</div>
+<header><div class="w nav">
+<a class="logo" href="#">Gluco<b>Balance</b></a>
+<div class="links"><a href="#demo">Pruébalo</a><a href="#incluye">Qué incluye</a><a href="#faq">Preguntas</a><a class="btn s" data-link="principal" href="#">Quiero mi recetario</a></div>
+</div></header>
+
+<main>
+<div class="w hero">
+<div>
+<span class="eb">Recetario interactivo · 200 recetas</span>
+<h1>Eres diabético y delgado: <em>deja de tener miedo a cada comida</em></h1>
+<p class="sub">El primer recetario interactivo hecho para quien no necesita bajar de peso. Elige el momento del día y descubre qué cocinar hoy, en menos de 30 segundos.</p>
+<ul><li>200 recetas con ingredientes de tu mercado</li><li>Filtros por momento, tiempo y objetivo</li><li>Cada receta te explica por qué funciona</li></ul>
+<a class="btn" data-link="principal" href="#">Quiero mi recetario interactivo →</a>
+<p class="micro">🔒 Pago seguro · Acceso inmediato · Garantía de 7 días</p>
+</div>
+<div class="phone" aria-hidden="true"><div class="scr">
+<div class="t">¿Qué cocino hoy?</div>
+<div class="mini"><span class="on">Almuerzo</span><span>Desayuno</span><span>Cena</span><span>Snack</span></div>
+<div class="mc"><small>ALMUERZO · 30 MIN</small><div>Pollo al horno con aguacate</div></div>
+<div class="mc"><small>ALMUERZO · 25 MIN</small><div>Bowl de lentejas y verduras</div></div>
+<div class="mc"><small>ALMUERZO · 20 MIN</small><div>Pescado con ensalada tibia</div></div>
+<div class="mc"><small>ALMUERZO · 15 MIN</small><div>Arepas de quinua con huevo</div></div>
+</div></div>
+</div>
+
+<div class="strip"><div class="w">
+<div><b>200 recetas</b>listas para cocinar</div><div><b>100% interactivo</b>filtra y elige en segundos</div><div><b>Hecho para LATAM</b>ingredientes accesibles</div><div><b>Garantía 7 días</b>con Hotmart</div>
+</div></div>
+
+<section class="alt" id="prueba"><div class="w c">
+<div class="k">Primera edición</div>
+<h2 id="pt">Sé de los primeros en tener el recetario interactivo</h2>
+<p class="sub" id="ps">Estamos lanzando la primera edición. Entra ahora y recibe las 200 recetas desde el primer día, con acceso inmediato.</p>
+<div class="grid" id="tm" style="display:none"></div>
+</div></section>
+
+<section><div class="w c">
+<div class="k">¿Te pasa esto?</div><h2>La mayoría de guías para diabéticos no fueron pensadas para ti</h2>
+<div class="grid">
+<div class="card"><div class="ic">⚖️</div><h3>“Baja de peso y listo”</h3><p>Si no te sobran kilos, ese consejo no te sirve. Y nadie te dice cómo comer en su lugar.</p></div>
+<div class="card"><div class="ic">😟</div><h3>Miedo en cada plato</h3><p>Dudas con el arroz, la fruta o el pan, y terminas repitiendo los mismos tres platos.</p></div>
+<div class="card"><div class="ic">🔁</div><h3>Cansancio de improvisar</h3><p>Cada día es la misma pregunta: ¿qué cocino hoy? Sin un plan, la decisión pesa más que la receta.</p></div>
+</div></div></section>
+
+<section class="alt" id="demo"><div class="w c">
+<div class="k">Pruébalo ahora</div><h2>Así de simple es decidir qué cocinar</h2>
+<p class="sub">Toca un momento del día y luego una receta para ver cómo te la explica por dentro.</p>
+<div class="chips" id="chips" role="group" aria-label="Momento del día"></div>
+<div class="grid" id="list"></div>
+<p class="micro">Es una muestra. El recetario completo trae 200 recetas con ingredientes y paso a paso.</p>
+<p><a class="btn" data-link="principal" href="#">Quiero las 200 recetas →</a></p>
+</div></section>
+
+<section id="incluye"><div class="w c">
+<div class="k">Qué incluye</div><h2>Todo para cocinar con tranquilidad</h2>
+<div class="grid">
+<div class="card"><div class="ic">🔎</div><h3>Buscador inteligente</h3><p>Filtra por momento del día, tiempo y objetivo. Encuentra una idea en segundos.</p></div>
+<div class="card"><div class="ic">🥑</div><h3>Pensado para no perder peso</h3><p>Platos saciantes y nutritivos, con la lógica de comer bien, no de comer menos.</p></div>
+<div class="card"><div class="ic">🛒</div><h3>Ingredientes de LATAM</h3><p>Con lo que ya tienes en casa y sustituciones simples para cada receta.</p></div>
+<div class="card"><div class="ic">💡</div><h3>El porqué de cada receta</h3><p>Aprende cómo se combina cada plato y gana confianza al comer.</p></div>
+<div class="card"><div class="ic">📱</div><h3>En tu celular</h3><p>Ábrelo en la cocina, en el mercado o donde estés. Acceso inmediato.</p></div>
+<div class="card"><div class="ic">🔄</div><h3>Variedad real</h3><p>200 opciones para no comer lo mismo cada semana.</p></div>
+</div></div></section>
+
+<section class="alt"><div class="w c">
+<div class="k">Cómo funciona</div><h2>De “¿qué como?” a “ya sé qué cocinar”</h2>
+<div class="grid">
+<div class="card"><div class="num" style="margin:0 auto">1</div><h3>Elige el momento</h3><p>Desayuno, almuerzo, cena o snack.</p></div>
+<div class="card"><div class="num" style="margin:0 auto">2</div><h3>Filtra a tu medida</h3><p>Tiempo disponible y lo que tienes en casa.</p></div>
+<div class="card"><div class="num" style="margin:0 auto">3</div><h3>Cocina sin miedo</h3><p>Sigue los pasos y entiende por qué funciona.</p></div>
+</div></div></section>
+
+<section id="precio"><div class="w c">
+<div class="k">Oferta de lanzamiento</div><h2>Empieza hoy a comer con tranquilidad</h2>
+<div class="offer">
+<div style="color:var(--mute)">Recetario Interactivo GlucoBalance</div>
+<div class="p">$6.99 <span style="font-size:20px;color:var(--mute);font-weight:600">USD</span></div>
+<div style="color:var(--mute);font-size:14px">Pago único · Paga en tu moneda local</div>
+<ul class="ck"><li>200 recetas interactivas</li><li>Buscador por momento, tiempo y objetivo</li><li>Sustituciones y explicación de cada receta</li><li>Acceso inmediato desde tu celular</li><li>Garantía de 7 días con Hotmart</li></ul>
+<a class="btn" data-link="principal" href="#">Sí, quiero mi recetario →</a>
+<p class="micro">🔒 Compra segura · Privacidad protegida</p>
+</div>
+<div class="gar"><span>🛡️</span><div><b style="color:var(--navy)">Garantía de 7 días con Hotmart.</b><br><span style="font-size:16px;color:var(--mute);display:block">Si no es lo que esperabas, puedes pedir tu reembolso dentro de los 7 días posteriores a la compra, a través de Hotmart.</span></div></div>
+</div></section>
+
+<section class="alt"><div class="w" style="max-width:760px">
+<div class="c"><div class="k">¿Es para ti?</div><h2>Para quién es y para quién no</h2></div>
+<div class="grid">
+<div class="card"><h3>✅ Es para ti si…</h3><p>Tienes diabetes, no buscas bajar de peso y quieres variedad, saciedad y tranquilidad al cocinar.</p></div>
+<div class="card"><h3>🚫 No es para ti si…</h3><p>Buscas un tratamiento médico o dejar tus medicamentos. Este recetario educa y no reemplaza a tu médico.</p></div>
+</div></div></section>
+
+<section id="faq"><div class="w" style="max-width:760px">
+<h2 class="c">Preguntas frecuentes</h2>
+<details><summary>¿Cómo recibo el recetario?</summary><p>Al confirmar tu pago recibes el acceso de inmediato en tu correo.</p></details>
+<details><summary>¿Sirve para diabetes tipo 1 y tipo 2?</summary><p>Las recetas son educativas y generales. Consulta con tu médico o nutricionista cómo adaptarlas a tu caso y tratamiento.</p></details>
+<details><summary>¿Puedo usarlo desde el celular?</summary><p>Sí, está diseñado para verse bien en celular, tablet y computadora.</p></details>
+<details><summary>¿Reemplaza mi tratamiento?</summary><p>No. Es una herramienta de educación y apoyo en la cocina; no sustituye el consejo médico.</p></details>
+<details><summary>¿Y si no me gusta?</summary><p>Tienes 7 días desde la compra para pedir tu reembolso a través de Hotmart.</p></details>
+</div></section>
+
+<section class="fin"><div class="w">
+<h2>Mañana puede ser distinto: ya sabrás qué cocinar</h2>
+<p class="sub" style="color:#d5e0f0">Deja de adivinar y empieza a disfrutar tu comida con tranquilidad.</p>
+<a class="btn" data-link="principal" href="#">Quiero mi recetario interactivo →</a>
+</div></section>
+</main>
+
+<footer><div class="w c">
+<p>Este contenido es informativo y educativo, y no sustituye la consulta con tu médico, nutricionista o profesional de la salud. Consulta siempre a un profesional antes de hacer cambios en tu alimentación. Los resultados varían de persona a persona.</p>
+<p>© 2026 GlucoBalance · Nutrition. Lifestyle. Harmony.</p>
+</div></footer>
+
+<div class="sticky"><span>Recetario Interactivo · 200 recetas</span><a class="btn" data-link="principal" href="#">Quiero mi recetario →</a></div>
+
+<script>
+// Enlace de pago (Hotmart) para todos los botones.
+var LINKS={principal:"https://pay.hotmart.com/T107762164F"};
+document.querySelectorAll("[data-link]").forEach(function(a){a.href=LINKS[a.dataset.link]||"#"});
+var R=[
+{n:"Tortilla de espinaca y queso fresco",m:"Desayuno",t:"10 min",w:"Proteína y grasa buena al empezar el día ayudan a la saciedad sin recargar el plato."},
+{n:"Avena con chía y canela",m:"Desayuno",t:"5 min",w:"La fibra de la chía acompaña a la avena para una energía más pareja."},
+{n:"Pollo al horno con aguacate",m:"Almuerzo",t:"30 min",w:"Proteína completa con grasas saludables: un plato que sacia y nutre."},
+{n:"Bowl de lentejas y verduras",m:"Almuerzo",t:"25 min",w:"Legumbres con verduras: fibra, proteína y mucho volumen en un solo bowl."},
+{n:"Crema de zapallo y jengibre",m:"Cena",t:"25 min",w:"Una cena ligera y reconfortante, con verduras como protagonista."},
+{n:"Pescado a la plancha con ensalada tibia",m:"Cena",t:"20 min",w:"Proteína magra con vegetales: rápida, simple y fácil de digerir."},
+{n:"Yogur natural con nueces",m:"Snack",t:"2 min",w:"Un snack con proteína y grasa buena para llegar a la próxima comida."},
+{n:"Hummus con palitos de pepino",m:"Snack",t:"10 min",w:"Garbanzo, fibra y frescura para picar sin culpa."}];
+var M=["Todas","Desayuno","Almuerzo","Cena","Snack"],cur="Todas";
+function draw(){
+var ch=document.getElementById("chips");ch.innerHTML="";
+M.forEach(function(x){var b=document.createElement("button");b.className="chip";b.textContent=x;b.setAttribute("aria-pressed",x===cur);b.onclick=function(){cur=x;draw()};ch.appendChild(b)});
+var l=document.getElementById("list");l.innerHTML="";
+R.filter(function(r){return cur==="Todas"||r.m===cur}).forEach(function(r){
+var d=document.createElement("div");d.className="card rc";
+d.innerHTML='<span class="tag">'+r.m.toUpperCase()+' · '+r.t+'</span><h3>'+r.n+'</h3><div class="why"><b>Por qué funciona:</b> '+r.w+'</div>';
+d.onclick=function(){d.classList.toggle("open")};l.appendChild(d)})}
+draw();
+// PRUEBA SOCIAL: completa solo con datos reales.
+// PERSONAS: cuando tengas más de 100 descargas reales, escribe el número aquí.
+// TESTIMONIOS: agrega reseñas reales, por ejemplo {n:"María, Lima",t:"Texto de la reseña"}.
+var PERSONAS=0,TESTIMONIOS=[];
+if(PERSONAS>=100){document.getElementById("pt").textContent="Más de "+PERSONAS+" personas ya están descargando el Recetario Interactivo";document.getElementById("ps").textContent="Únete a quienes ya cocinan sin miedo a la glucosa.";}
+if(TESTIMONIOS.length){var tm=document.getElementById("tm");tm.style.display="grid";TESTIMONIOS.forEach(function(x){var d=document.createElement("div");d.className="card";d.style.textAlign="left";d.innerHTML='<p>“'+x.t+'”</p><h3 style="font-size:15px;margin-top:12px">'+x.n+'</h3>';tm.appendChild(d)})}
+</script>
+</body>
+</html>
